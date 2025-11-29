@@ -1,0 +1,5 @@
+{
+  "name": "RailFeast - PNR-Free Food Delivery",
+  "description": "Order food on trains without a PNR. Simply provide your train number, coach details, and station. Features AI-powered local food recommendations.",
+  "requestFramePermissions": []
+}
